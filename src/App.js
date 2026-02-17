@@ -1,9 +1,12 @@
+import logo from './logo.svg';
 import './App.css';
-import Contaxtinput from "./Contaxtinput"
+import Todoapp from './todoapp'
+
 function App() {
   return (
-    <div  className="App">
-    <Contaxtinput/>
+    <div className="App">
+     
+     <Todoapp/>
     </div>
   );
 }
